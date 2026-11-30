@@ -18,7 +18,8 @@ st.title("Fruits and Vegetables Classification - Xception")
 st.write("Upload a fruit or vegetable image.")
 
 file = st.file_uploader("Upload an image", type=["jpg", "jpeg", "png"])
-file or st.stop()  # Görüntü yüklenmesini bekler
+if file is None:  # Görüntü yüklenmediyse
+    st.stop()  # Uygulamayı bekletir
 
 img = Image.open(file)  # Görüntüyü açar
 st.image(img, caption='Uploaded Image')  # Görüntüyü gösterir
