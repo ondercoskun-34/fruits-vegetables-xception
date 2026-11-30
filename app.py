@@ -42,5 +42,5 @@ class_names = [
 ]
 
 st.write(f"Prediction: {class_names[predicted_class]}")  # Tahmini gösterir
-
+st.write(f"Confidence: {np.max(prediction)*100:.2f}%")  # Tahmin güven oranı
 # Meyve ve Sebze Tahmin eden Xception Modeli
